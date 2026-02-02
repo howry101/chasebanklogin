@@ -1,0 +1,12 @@
+/* Force the login container to be responsive */
+.login-container-class { /* Replace with actual class found via Inspector */
+    max-width: 100% !important;
+    width: 400px; /* Desktop default */
+}
+
+@media (max-width: 480px) {
+    .login-container-class {
+        width: 100% !important;
+        padding: 0 20px !important;
+    }
+}
